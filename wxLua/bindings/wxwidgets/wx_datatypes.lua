@@ -7218,6 +7218,7 @@ wx_preprocConditionTable =
   ["%wxchkver_3_1_5"] = "wxCHECK_VERSION(3,1,5)",
   ["%wxchkver_3_1_6"] = "wxCHECK_VERSION(3,1,6)",
   ["%wxchkver_3_2_2"] = "wxCHECK_VERSION(3,2,2)",
+  ["%wxchkver_3_4_0"] = "wxCHECK_VERSION(3,4,0)",
   ["%wxcompat_2_4"] = "(defined(WXWIN_COMPATIBILITY_2_4) && WXWIN_COMPATIBILITY_2_4)",
   ["%wxcompat_2_6"] = "(defined(WXWIN_COMPATIBILITY_2_6) && WXWIN_COMPATIBILITY_2_6)",
   ["%wxcompat_2_8"] = "(defined(WXWIN_COMPATIBILITY_2_8) && WXWIN_COMPATIBILITY_2_8)",

@@ -11229,10 +11229,13 @@ static int LUACALL wxLua_wxScrollHelper_AdjustScrollbars(lua_State *L)
     return 0;
 }
 
+#endif // (wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow)
+
+#if (!wxCHECK_VERSION(3,4,0)) && ((wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow))
 static wxLuaArgType s_wxluatypeArray_wxLua_wxScrollHelper_CalcScrollInc[] = { &wxluatype_wxScrollHelper, &wxluatype_wxScrollWinEvent, NULL };
 static int LUACALL wxLua_wxScrollHelper_CalcScrollInc(lua_State *L);
 static wxLuaBindCFunc s_wxluafunc_wxLua_wxScrollHelper_CalcScrollInc[1] = {{ wxLua_wxScrollHelper_CalcScrollInc, WXLUAMETHOD_METHOD, 2, 2, s_wxluatypeArray_wxLua_wxScrollHelper_CalcScrollInc }};
-//     int CalcScrollInc(wxScrollWinEvent& event);
+//     !%wxchkver_3_4_0 int CalcScrollInc(wxScrollWinEvent& event);
 static int LUACALL wxLua_wxScrollHelper_CalcScrollInc(lua_State *L)
 {
     // wxScrollWinEvent event
@@ -11255,6 +11258,9 @@ if ((double)(lua_Integer)returns == (double)returns) {
     return 1;
 }
 
+#endif // (!wxCHECK_VERSION(3,4,0)) && ((wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow))
+
+#if (wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow)
 static wxLuaArgType s_wxluatypeArray_wxLua_wxScrollHelper_CalcScrolledPosition[] = { &wxluatype_wxScrollHelper, &wxluatype_TNUMBER, &wxluatype_TNUMBER, NULL };
 static int LUACALL wxLua_wxScrollHelper_CalcScrolledPosition(lua_State *L);
 static wxLuaBindCFunc s_wxluafunc_wxLua_wxScrollHelper_CalcScrolledPosition[1] = {{ wxLua_wxScrollHelper_CalcScrolledPosition, WXLUAMETHOD_METHOD, 3, 3, s_wxluatypeArray_wxLua_wxScrollHelper_CalcScrolledPosition }};
@@ -11522,10 +11528,13 @@ static int LUACALL wxLua_wxScrollHelper_GetViewStart(lua_State *L)
 }
 
 
+#endif // (wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow)
+
+#if (!wxCHECK_VERSION(3,4,0)) && ((wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow))
 static wxLuaArgType s_wxluatypeArray_wxLua_wxScrollHelper_HandleOnChar[] = { &wxluatype_wxScrollHelper, &wxluatype_wxKeyEvent, NULL };
 static int LUACALL wxLua_wxScrollHelper_HandleOnChar(lua_State *L);
 static wxLuaBindCFunc s_wxluafunc_wxLua_wxScrollHelper_HandleOnChar[1] = {{ wxLua_wxScrollHelper_HandleOnChar, WXLUAMETHOD_METHOD, 2, 2, s_wxluatypeArray_wxLua_wxScrollHelper_HandleOnChar }};
-//     void HandleOnChar(wxKeyEvent& event);
+//     !%wxchkver_3_4_0 void HandleOnChar(wxKeyEvent& event);
 static int LUACALL wxLua_wxScrollHelper_HandleOnChar(lua_State *L)
 {
     // wxKeyEvent event
@@ -11541,7 +11550,7 @@ static int LUACALL wxLua_wxScrollHelper_HandleOnChar(lua_State *L)
 static wxLuaArgType s_wxluatypeArray_wxLua_wxScrollHelper_HandleOnMouseEnter[] = { &wxluatype_wxScrollHelper, &wxluatype_wxMouseEvent, NULL };
 static int LUACALL wxLua_wxScrollHelper_HandleOnMouseEnter(lua_State *L);
 static wxLuaBindCFunc s_wxluafunc_wxLua_wxScrollHelper_HandleOnMouseEnter[1] = {{ wxLua_wxScrollHelper_HandleOnMouseEnter, WXLUAMETHOD_METHOD, 2, 2, s_wxluatypeArray_wxLua_wxScrollHelper_HandleOnMouseEnter }};
-//     void HandleOnMouseEnter(wxMouseEvent& event);
+//     !%wxchkver_3_4_0 void HandleOnMouseEnter(wxMouseEvent& event);
 static int LUACALL wxLua_wxScrollHelper_HandleOnMouseEnter(lua_State *L)
 {
     // wxMouseEvent event
@@ -11557,7 +11566,7 @@ static int LUACALL wxLua_wxScrollHelper_HandleOnMouseEnter(lua_State *L)
 static wxLuaArgType s_wxluatypeArray_wxLua_wxScrollHelper_HandleOnMouseLeave[] = { &wxluatype_wxScrollHelper, &wxluatype_wxMouseEvent, NULL };
 static int LUACALL wxLua_wxScrollHelper_HandleOnMouseLeave(lua_State *L);
 static wxLuaBindCFunc s_wxluafunc_wxLua_wxScrollHelper_HandleOnMouseLeave[1] = {{ wxLua_wxScrollHelper_HandleOnMouseLeave, WXLUAMETHOD_METHOD, 2, 2, s_wxluatypeArray_wxLua_wxScrollHelper_HandleOnMouseLeave }};
-//     void HandleOnMouseLeave(wxMouseEvent& event);
+//     !%wxchkver_3_4_0 void HandleOnMouseLeave(wxMouseEvent& event);
 static int LUACALL wxLua_wxScrollHelper_HandleOnMouseLeave(lua_State *L)
 {
     // wxMouseEvent event
@@ -11573,7 +11582,7 @@ static int LUACALL wxLua_wxScrollHelper_HandleOnMouseLeave(lua_State *L)
 static wxLuaArgType s_wxluatypeArray_wxLua_wxScrollHelper_HandleOnPaint[] = { &wxluatype_wxScrollHelper, &wxluatype_wxPaintEvent, NULL };
 static int LUACALL wxLua_wxScrollHelper_HandleOnPaint(lua_State *L);
 static wxLuaBindCFunc s_wxluafunc_wxLua_wxScrollHelper_HandleOnPaint[1] = {{ wxLua_wxScrollHelper_HandleOnPaint, WXLUAMETHOD_METHOD, 2, 2, s_wxluatypeArray_wxLua_wxScrollHelper_HandleOnPaint }};
-//     void HandleOnPaint(wxPaintEvent& event);
+//     !%wxchkver_3_4_0 void HandleOnPaint(wxPaintEvent& event);
 static int LUACALL wxLua_wxScrollHelper_HandleOnPaint(lua_State *L)
 {
     // wxPaintEvent event
@@ -11589,7 +11598,7 @@ static int LUACALL wxLua_wxScrollHelper_HandleOnPaint(lua_State *L)
 static wxLuaArgType s_wxluatypeArray_wxLua_wxScrollHelper_HandleOnScroll[] = { &wxluatype_wxScrollHelper, &wxluatype_wxScrollWinEvent, NULL };
 static int LUACALL wxLua_wxScrollHelper_HandleOnScroll(lua_State *L);
 static wxLuaBindCFunc s_wxluafunc_wxLua_wxScrollHelper_HandleOnScroll[1] = {{ wxLua_wxScrollHelper_HandleOnScroll, WXLUAMETHOD_METHOD, 2, 2, s_wxluatypeArray_wxLua_wxScrollHelper_HandleOnScroll }};
-//     void HandleOnScroll(wxScrollWinEvent& event);
+//     !%wxchkver_3_4_0 void HandleOnScroll(wxScrollWinEvent& event);
 static int LUACALL wxLua_wxScrollHelper_HandleOnScroll(lua_State *L)
 {
     // wxScrollWinEvent event
@@ -11605,7 +11614,7 @@ static int LUACALL wxLua_wxScrollHelper_HandleOnScroll(lua_State *L)
 static wxLuaArgType s_wxluatypeArray_wxLua_wxScrollHelper_HandleOnSize[] = { &wxluatype_wxScrollHelper, &wxluatype_wxSizeEvent, NULL };
 static int LUACALL wxLua_wxScrollHelper_HandleOnSize(lua_State *L);
 static wxLuaBindCFunc s_wxluafunc_wxLua_wxScrollHelper_HandleOnSize[1] = {{ wxLua_wxScrollHelper_HandleOnSize, WXLUAMETHOD_METHOD, 2, 2, s_wxluatypeArray_wxLua_wxScrollHelper_HandleOnSize }};
-//     void HandleOnSize(wxSizeEvent& event);
+//     !%wxchkver_3_4_0 void HandleOnSize(wxSizeEvent& event);
 static int LUACALL wxLua_wxScrollHelper_HandleOnSize(lua_State *L)
 {
     // wxSizeEvent event
@@ -11618,6 +11627,9 @@ static int LUACALL wxLua_wxScrollHelper_HandleOnSize(lua_State *L)
     return 0;
 }
 
+#endif // (!wxCHECK_VERSION(3,4,0)) && ((wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow))
+
+#if (wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow)
 static wxLuaArgType s_wxluatypeArray_wxLua_wxScrollHelper_IsAutoScrolling[] = { &wxluatype_wxScrollHelper, NULL };
 static int LUACALL wxLua_wxScrollHelper_IsAutoScrolling(lua_State *L);
 static wxLuaBindCFunc s_wxluafunc_wxLua_wxScrollHelper_IsAutoScrolling[1] = {{ wxLua_wxScrollHelper_IsAutoScrolling, WXLUAMETHOD_METHOD, 1, 1, s_wxluatypeArray_wxLua_wxScrollHelper_IsAutoScrolling }};
@@ -11920,7 +11932,13 @@ void wxLua_wxScrollHelper_delete_function(void** p)
 wxLuaBindMethod wxScrollHelper_methods[] = {
 #if (wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow)
     { "AdjustScrollbars", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_AdjustScrollbars, 1, NULL },
+#endif // (wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow)
+
+#if (!wxCHECK_VERSION(3,4,0)) && ((wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow))
     { "CalcScrollInc", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_CalcScrollInc, 1, NULL },
+#endif // (!wxCHECK_VERSION(3,4,0)) && ((wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow))
+
+#if (wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow)
     { "CalcScrolledPosition", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_CalcScrolledPosition, 1, NULL },
     { "CalcUnscrolledPosition", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_CalcUnscrolledPosition, 1, NULL },
     { "DisableKeyboardScrolling", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_DisableKeyboardScrolling, 1, NULL },
@@ -11946,12 +11964,18 @@ wxLuaBindMethod wxScrollHelper_methods[] = {
 #if (wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow)
     { "GetTargetWindow", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_GetTargetWindow, 1, NULL },
     { "GetViewStart", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_GetViewStart, 1, NULL },
+#endif // (wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow)
+
+#if (!wxCHECK_VERSION(3,4,0)) && ((wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow))
     { "HandleOnChar", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_HandleOnChar, 1, NULL },
     { "HandleOnMouseEnter", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_HandleOnMouseEnter, 1, NULL },
     { "HandleOnMouseLeave", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_HandleOnMouseLeave, 1, NULL },
     { "HandleOnPaint", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_HandleOnPaint, 1, NULL },
     { "HandleOnScroll", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_HandleOnScroll, 1, NULL },
     { "HandleOnSize", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_HandleOnSize, 1, NULL },
+#endif // (!wxCHECK_VERSION(3,4,0)) && ((wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow))
+
+#if (wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow)
     { "IsAutoScrolling", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_IsAutoScrolling, 1, NULL },
     { "IsScrollbarShown", WXLUAMETHOD_METHOD, s_wxluafunc_wxLua_wxScrollHelper_IsScrollbarShown, 1, NULL },
 #endif // (wxCHECK_VERSION(3,0,0)) && (wxLUA_USE_wxScrolledWindow)
